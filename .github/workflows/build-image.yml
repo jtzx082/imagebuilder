@@ -155,6 +155,7 @@ jobs:
           SDK_RELEASE: ${{ inputs.sdk_release }}
           IMAGEBUILDER_URL: ${{ inputs.imagebuilder_url }}
           PREFLIGHT: ${{ inputs.preflight }}
+          KERNEL_PARTSIZE: ${{ inputs.kernel_partsize }}
           ROOTFS_PARTSIZE: ${{ inputs.rootfs_partsize }}
           INSTALL_DAEDE: ${{ inputs.install_daede }}
           DAEDE_RELEASE_TAG: ${{ inputs.daede_release_tag }}
