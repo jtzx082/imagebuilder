@@ -158,10 +158,10 @@ if [ -z "${EXTRA_PACKAGES:-}" ]; then
     curl nano bash openssh-sftp-server
     uhttpd uhttpd-mod-ubus luci-app-uhttpd luci-i18n-uhttpd-zh-cn
     ttyd luci-app-ttyd luci-i18n-ttyd-zh-cn
-    attendedsysupgrade-common luci-app-attendedsysupgrade luci-i18n-attendedsysupgrade-zh-cn
+    -attendedsysupgrade-common -luci-app-attendedsysupgrade -luci-i18n-attendedsysupgrade-zh-cn
 
     # dae / daed eBPF 依赖与管理界面
-    luci-app-daede kmod-sched-core kmod-sched-bpf kmod-veth kmod-xdp-sockets-diag
+    # luci-app-daede kmod-sched-core kmod-sched-bpf kmod-veth kmod-xdp-sockets-diag
 
     # 网络与代理工具
     -luci-app-openclash
