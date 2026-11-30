@@ -58,7 +58,7 @@ on:
       disabled_services:
         description: 固件中默认禁用开机自启的服务（空格分隔；避免多代理内核冲突，留空则全部默认启用）
         required: false
-        default: "openclash homeproxy sing-box"
+        default: ""
       enable_build_shims:
         description: 启用离线构建伪装垫片（消除第三方插件 init.d 与 grub-bios-setup 无害告警，不影响固件内容）
         required: true
