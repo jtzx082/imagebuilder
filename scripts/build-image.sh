@@ -28,7 +28,7 @@ IMAGEBUILDER_URL="${IMAGEBUILDER_URL:-https://downloads.immortalwrt.org/releases
 EXTRA_IMAGE_NAME="${EXTRA_IMAGE_NAME:-daede}"
 OUT_DIR="${OUT_DIR:-$ROOT_DIR/out}"
 PREFLIGHT="${PREFLIGHT:-1}"
-KERNEL_PARTSIZE="${ROOTFS_PARTSIZE:-128}"
+KERNEL_PARTSIZE="${KERNEL_PARTSIZE:-128}"
 ROOTFS_PARTSIZE="${ROOTFS_PARTSIZE:-1024}"
 INSTALL_DAEDE="${INSTALL_DAEDE:-0}"
 DAEDE_REPO="${DAEDE_REPO:-kenzok8/openwrt-daede}"
@@ -39,6 +39,11 @@ DISABLED_SERVICES="${DISABLED_SERVICES:-}"
 ENABLE_BUILD_SHIMS="${ENABLE_BUILD_SHIMS:-1}"
 
 # 参数合法性校验
+if ! [[ "$KERNEL_PARTSIZE" =~ ^[0-9]+$ ]] || [ "$KERNEL_PARTSIZE" -lt 128 ]; then
+  echo "ERROR: KERNEL_PARTSIZE must be an integer >= 128 (got: '$KERNEL_PARTSIZE')" >&2
+  exit 1
+fi
+
 if ! [[ "$ROOTFS_PARTSIZE" =~ ^[0-9]+$ ]] || [ "$ROOTFS_PARTSIZE" -lt 128 ]; then
   echo "ERROR: ROOTFS_PARTSIZE must be an integer >= 128 (got: '$ROOTFS_PARTSIZE')" >&2
   exit 1
