@@ -164,11 +164,11 @@ if [ -z "${EXTRA_PACKAGES:-}" ]; then
     luci-app-daede kmod-sched-core kmod-sched-bpf kmod-veth kmod-xdp-sockets-diag
 
     # 网络与代理工具
-    luci-app-openclash
+    -luci-app-openclash
     luci-app-homeproxy luci-i18n-homeproxy-zh-cn
     ddns-go luci-app-ddns-go luci-i18n-ddns-go-zh-cn
     npc nps luci-app-nps luci-i18n-nps-zh-cn
-    luci-app-openvpn luci-i18n-openvpn-zh-cn
+    -luci-app-openvpn -luci-i18n-openvpn-zh-cn
     zerotier luci-app-zerotier luci-i18n-zerotier-zh-cn
     libminiupnpc miniupnpd-nftables luci-app-upnp luci-i18n-upnp-zh-cn
     banip luci-app-banip luci-i18n-banip-zh-cn
