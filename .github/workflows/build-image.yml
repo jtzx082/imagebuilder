@@ -35,6 +35,10 @@ on:
         options:
           - "true"
           - "false"
+      kernel_partsize:
+        description: 根文件系统分区大小（MB）
+        required: true
+        default: "128"    
       rootfs_partsize:
         description: 根文件系统分区大小（MB）
         required: true
